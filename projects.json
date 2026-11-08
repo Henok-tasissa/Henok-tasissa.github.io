@@ -25,10 +25,11 @@
       "description": "An Amharic word connect game: swipe fidel tiles on a wheel to fill a crossword. 5,000 levels in 50 packs, bonus words, hints, daily rewards and trophies.",
       "bundleId": "com.wordsprout.amharic",
       "color": "#2FA36B",
-      "updated": "24 October 2026",
+      "updated": "8 November 2026",
       "ads": true,
       "purchases": true,
-      "accounts": false
+      "accounts": false,
+      "crash_reports": true
     },
     {
       "slug": "palabra-a-palabra",
