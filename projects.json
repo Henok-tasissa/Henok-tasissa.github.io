@@ -118,6 +118,24 @@
       "terms_ads_text": "Some ads are optional rewarded videos you choose to watch to carry a run on; the other is a banner on the game screen. The app never requires you to watch a video.",
       "content_title": "Scores, streaks and daily runs",
       "content_text": "Scores, ranks, stage ratings, daily streaks and spare embers exist only inside the app and have no cash value. A daily streak depends on the date and time set on your device. Each day's Dayforge is generated from the date, so it is the same for every player that day, but there is no online leaderboard and scores are not checked or compared by us."
+    },
+    {
+      "slug": "ethio-keyboard",
+      "name": "Ethio Amharic Keyboard",
+      "initial": "ኢ",
+      "tagline": "Amharic typing, made simple",
+      "language": "Amharic",
+      "description": "A fast, private keyboard for typing Amharic on iPhone and iPad, with the full Fidel layout or with English letters.",
+      "bundleId": "com.henok.Ethio-Keyboard",
+      "color": "#00683E",
+      "accounts": false,
+      "ads": false,
+      "purchases": false,
+      "store_url": "https://apps.apple.com/app/id6821792798",
+      "support_prompt": "Questions or ideas?",
+      "privacy_url": "https://henok-tasissa.github.io/ethio-keyboard-legal/privacy-policy.html",
+      "terms_url": "https://henok-tasissa.github.io/ethio-keyboard-legal/terms-of-use.html",
+      "legal_note": "The keyboard has no accounts, no ads and nothing to buy. It works offline, and what you type stays on your device."
     }
   ]
 }

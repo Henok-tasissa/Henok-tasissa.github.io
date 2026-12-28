@@ -68,6 +68,20 @@ cards = []
 for p in cfg["projects"]:
     out = ROOT / "projects" / p["slug"]
     out.mkdir(parents=True, exist_ok=True)
+    # An app whose privacy policy and terms live elsewhere (no ads, no purchases): only its own page is built here.
+    if p.get("privacy_url"):
+        footer = f' · <a href="{p["privacy_url"]}">Privacy</a> · <a href="{p["terms_url"]}">Terms</a>'
+        keys = ("name", "tagline", "description", "store_url", "support_prompt", "privacy_url", "terms_url", "legal_note")
+        (out / "index.html").write_text(page(
+            "project_app", title=p["name"], meta=p["description"], color=p["color"], initial=p["initial"],
+            root="../../", footer_links=footer, **{k: p[k] for k in keys},
+        ))
+        cards.append(
+            f'    <a class="card" href="projects/{p["slug"]}/index.html"><h3>{p["name"]}</h3>'
+            f'<p>{p["language"]} · {p["tagline"]}</p>'
+            f'<p class="links"><span>Privacy</span><span>Terms</span></p></a>'
+        )
+        continue
     latin = f" ({p['latinName']})" if p.get("latinName") else ""
     vars = {k: p[k] for k in ("name", "tagline", "description", "updated")} | {"latin": latin}
     for k, default in DEFAULTS.items():
