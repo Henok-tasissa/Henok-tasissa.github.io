@@ -64,6 +64,47 @@ SERVICES_FREE = {
     True: ("Google, PostHog, Sentry, Apple and Expo", "Google, PostHog, Sentry, Apple"),
 }
 
+# Purchase wording: (sold on iOS and Android, sold on iOS only). A project with "ios_only_purchases": true sells nothing
+# on Android and uses the second one.
+PURCHASE_TEXT = {
+    'buy_short': (
+        'what Apple, Google Play and RevenueCat need to process purchases',
+        'what Apple and RevenueCat need to process purchases on iOS',
+    ),
+    'buy_verb': (
+        'Buying',
+        'On iOS, buying',
+    ),
+    'buy_records': (
+        'Apple, Google and RevenueCat as long',
+        'Apple and RevenueCat as long',
+    ),
+    'buy_restore': (
+        'Purchases of <strong>Remove Ads</strong> can be restored',
+        'On iOS, purchases of <strong>Remove Ads</strong> can be restored',
+    ),
+    'buy_project': (
+        'purchases are handled by the App Store, Google Play and RevenueCat.',
+        'purchases, offered only in the iOS version, are handled by the App Store and RevenueCat.',
+    ),
+    'buy_rc': (
+        'We use',
+        'On iOS, we use',
+    ),
+    'buy_who': (
+        'are processed by the Apple App Store or Google Play under their own terms and privacy policies. We never see your payment details.',
+        'are offered only in the iOS version and are processed by the Apple App Store under its own terms and privacy policy. We never see your payment details. The Android version has no in-app purchases and does not use RevenueCat.',
+    ),
+    'buy_terms': (
+        'In-app purchases are sold and billed by the Apple App Store or Google Play, under their terms.',
+        'In-app purchases are offered only in the iOS version and are sold and billed by the Apple App Store, under its terms. The Android version has no in-app purchases.',
+    ),
+    'buy_refunds': (
+        'Refunds are handled by Apple or Google according to their policies;',
+        'Refunds are handled by Apple according to its policies;',
+    ),
+}
+
 cards = []
 for p in cfg["projects"]:
     out = ROOT / "projects" / p["slug"]
@@ -83,9 +124,17 @@ for p in cfg["projects"]:
         )
         continue
     latin = f" ({p['latinName']})" if p.get("latinName") else ""
+    # "android_name": the game has another name on Google Play; every page must show both.
+    android = p.get("android_name")
+    if android:
+        latin += f" ({android} on Android)"
     vars = {k: p[k] for k in ("name", "tagline", "description", "updated")} | {"latin": latin}
     for k, default in DEFAULTS.items():
         vars[k] = p.get(k, default)
+    vars["android_note"] = f" (called <strong>{android}</strong> on Android)" if android else ""
+    vars["android_line"] = f" On Android the game is called {android}." if android else ""
+    for k, texts in PURCHASE_TEXT.items():
+        vars[k] = texts[bool(p.get("ios_only_purchases"))]
     crash = bool(p.get("crash_reports"))
     vars["crash_item"] = CRASH_ITEM if crash else ""
     free = p.get("purchases", True) is False

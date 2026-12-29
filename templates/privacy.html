@@ -3,10 +3,10 @@
   <h1>Privacy Policy</h1>
   <p class="updated">{name}{latin} · Last updated: {updated}</p>
 
-  <p>This policy explains what <strong>{name}</strong> ("the app"), published by {owner} ("we", an individual), does with your data on iOS and Android. We are the controller of the limited data described here. You can reach us at the email address in section 13.</p>
+  <p>This policy explains what <strong>{name}</strong>{android_note} ("the app"), published by {owner} ("we", an individual), does with your data on iOS and Android. We are the controller of the limited data described here. You can reach us at the email address in section 13.</p>
 
   <div class="card">
-    <strong>In short:</strong> the app has no accounts and no login. Your game progress stays on your device. The only data that leaves your device is anonymous usage statistics (no identity, no IP address stored), what Google AdMob needs to show ads, what Apple, Google Play and RevenueCat need to process purchases, routine technical requests when the app checks for updates, and any email you choose to send us. We never sell your data.
+    <strong>In short:</strong> the app has no accounts and no login. Your game progress stays on your device. The only data that leaves your device is anonymous usage statistics (no identity, no IP address stored), what Google AdMob needs to show ads, {buy_short}, routine technical requests when the app checks for updates, and any email you choose to send us. We never sell your data.
   </div>
 
   <h2>1. Data stored on your device</h2>
@@ -26,12 +26,12 @@
     <li>On iOS, the app asks "Allow tracking?" before using the advertising identifier. If you decline, you still get the whole game and ads become non-personalized.</li>
     <li>In the European Economic Area, the United Kingdom and Switzerland, a consent form appears on first launch. You can change your choice at any time with "Ad privacy options" in the app's Shop screen.</li>
     <li>You can reset or limit your advertising identifier in your device settings (iOS: Settings → Privacy &amp; Security → Tracking; Android: Settings → Google → Ads).</li>
-    <li>Buying <strong>Remove Ads</strong> stops {remove_ads_effect} permanently. Rewarded videos remain optional.</li>
+    <li>{buy_verb} <strong>Remove Ads</strong> stops {remove_ads_effect} permanently. Rewarded videos remain optional.</li>
   </ul>
 
   <h2>3. In-app purchases</h2>
-  <p>Purchases ({purchases_list}) are processed by the Apple App Store or Google Play under their own terms and privacy policies. We never see your payment details.</p>
-  <p>We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to validate purchases and let you restore them on a new device. RevenueCat receives a random anonymous app user ID generated on your device, the purchase receipt, and the technical information any internet service receives when an app connects to it. It does not receive your name or email.</p>
+  <p>Purchases ({purchases_list}) {buy_who}</p>
+  <p>{buy_rc} <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to validate purchases and let you restore them on a new device. RevenueCat receives a random anonymous app user ID generated on your device, the purchase receipt, and the technical information any internet service receives when an app connects to it. It does not receive your name or email.</p>
 
   <h2>4. Anonymous usage statistics</h2>
   <p>To learn which levels are too hard, whether the game is fun and whether it works well, the app sends anonymous usage events to <a href="https://posthog.com/privacy">PostHog</a>, such as "level 12 completed with 3 stars", "{second_event}" or "an ad was shown". Each event carries a random ID generated when you install the app, the app name and version, and your operating system (iOS or Android).</p>
@@ -61,7 +61,7 @@
   <p>The app is intended for a general audience and is not directed at children under 13 (or under the higher age that applies where you live). We do not knowingly collect personal data from children. Where the law requires a parent's or guardian's consent for a child to use online services, that consent is needed to use the app. If you believe a child has provided us with personal data, contact us and we will delete it.</p>
 
   <h2>9. Data retention and deletion</h2>
-  <p>Progress stays on your device until you delete the app. Advertising data is retained by Google under its retention policies. Purchase records are retained by Apple, Google and RevenueCat as long as needed to honor your purchases and meet legal obligations. Anonymous usage events are kept only as long as they are useful for analysis. To ask for deletion of data held by RevenueCat or PostHog on your behalf, email us with the approximate date you installed the app or made a purchase and the store you used; because the data is anonymous, we may need these details to find it.</p>
+  <p>Progress stays on your device until you delete the app. Advertising data is retained by Google under its retention policies. Purchase records are retained by {buy_records} as needed to honor your purchases and meet legal obligations. Anonymous usage events are kept only as long as they are useful for analysis. To ask for deletion of data held by RevenueCat or PostHog on your behalf, email us with the approximate date you installed the app or made a purchase and the store you used; because the data is anonymous, we may need these details to find it.</p>
 
   <h2>10. Your rights and legal bases</h2>
   <p>Depending on where you live (for example under the GDPR in Europe and the UK, or the CCPA in California), you may have the right to access, correct, delete or restrict the processing of your personal data, to object to or withdraw consent for personalized advertising, and to complain to your local data protection authority. Where the GDPR applies, we rely on your consent for personalized ads, on contract performance for purchases, and on our legitimate interest in improving the app for anonymous statistics. We do not sell or share personal information for cross-context behavioral advertising ourselves, and we do not respond to browser "Do Not Track" signals because the app is not a website. Use the choices in section 2, or contact us at the address below.</p>
