@@ -25,6 +25,7 @@ def page(template, *, title, meta, color, initial, root, footer_links="", **vars
 
 # Wording that differs between word games and other games. Existing projects keep these defaults.
 DEFAULTS = {
+    "settings_example": "the sound and reminder switches",
     "progress_items": "collected letter tiles",
     "notifications_text": "If you allow reminders, they are scheduled on your device and nothing about them leaves it",
     "content_assets": "word selections",
@@ -48,6 +49,10 @@ DEFAULTS = {
 
 # Projects with "crash_reports": true send crash reports to Sentry; the policy must say so (never hand-edit the built
 # HTML for this, a rebuild would drop it).
+INSIGHTS_ITEM = (
+    "\n    <li>Each time the app starts, Expo Insights receives a random install ID, the app version, and the phone's operating "
+    "system and its version, so we can count installs and see which versions are in use. It carries no name, email or advertising identifier</li>"
+)
 CRASH_ITEM = (
     '\n    <li>If the app crashes, a crash report is sent to <a href="https://sentry.io/privacy/">Sentry</a>. It contains '
     "technical details only (device model, operating system and app version, and the error), with no name, account or "
@@ -137,6 +142,7 @@ for p in cfg["projects"]:
         vars[k] = texts[bool(p.get("ios_only_purchases"))]
     crash = bool(p.get("crash_reports"))
     vars["crash_item"] = CRASH_ITEM if crash else ""
+    if p.get("expo_insights"): vars["crash_item"] += INSIGHTS_ITEM
     free = p.get("purchases", True) is False
     kind = "_free" if free else ""
     vars["services_connect"], vars["services_transfer"] = (SERVICES_FREE if free else SERVICES)[crash]
