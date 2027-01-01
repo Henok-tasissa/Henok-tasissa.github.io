@@ -43,16 +43,16 @@
 <header><div class="wrap"><div class="tile" style="width:44px;height:44px;font-size:26px" aria-hidden="true">W</div><a href="index.html">Wobbleshell</a><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
 <main class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="updated">Wobbleshell · Last updated: 31 December 2026</p>
+  <p class="updated">Wobbleshell · Last updated: 1 January 2027</p>
 
   <p>This policy explains what <strong>Wobbleshell</strong> ("the app"), published by Henok Tasissa ("we", an individual), does with your data on iOS and Android. We are the controller of the limited data described here. You can reach us at the email address in section 12.</p>
 
   <div class="card">
-    <strong>In short:</strong> the app is free, with no accounts, no login and nothing to buy. Your game progress stays on your device. The only data that leaves your device is anonymous usage statistics (no identity, no IP address stored), what Google AdMob needs to show ads, routine technical requests when the app checks for updates, and any email you choose to send us. We never sell your data.
+    <strong>In short:</strong> the app is free, with no accounts, no login and nothing to buy. Your game progress stays on your device. The only data that leaves your device is usage statistics and technical reports that are not linked to your identity (no IP address stored), what Google AdMob needs to show ads, routine technical requests when the app checks for updates, and any email you choose to send us. We never sell your data.
   </div>
 
   <h2>1. Data stored on your device</h2>
-  <p>The app saves your progress locally using your device's app storage: the levels you have finished and their stars, what you have built on the island, how far Bo has grown, your boosters, your best score, whether you have finished the lesson, the height of the ad banner on your device, and a random ID used only for the anonymous statistics in section 3, and settings such as the sound and vibration switches. This data is not sent to us. Deleting the app deletes it.</p>
+  <p>The app saves your progress locally using your device's app storage: the levels you have finished and their stars, what you have built on the island, how far Bo has grown, your boosters, your best score, whether you have finished the lesson, the height of the ad banner on your device, and a random ID used only for the usage statistics in section 3, and settings such as the sound and vibration switches. This data is not sent to us. Deleting the app deletes it.</p>
 
   <h2>2. Advertising (Google AdMob)</h2>
   <p>The app shows ads through Google AdMob: a banner at the bottom of the game screen, full-screen ads between some levels, and rewarded videos you choose to watch to get a free booster or a second chance at a level. To serve and measure ads, Google's SDK may collect:</p>
@@ -71,19 +71,20 @@
     <li>Rewarded videos are always optional: the app never requires you to watch one.</li>
   </ul>
 
-  <h2>3. Anonymous usage statistics</h2>
-  <p>To learn which parts of the game are too hard, whether it is fun and whether it works well, the app sends anonymous usage events to <a href="https://posthog.com/privacy">PostHog</a>, such as "level 12 was cleared with a score of 900", "something was built on the island" or "a rewarded ad was watched". Each event carries a random ID generated when you install the app, the app name and version, and your operating system (iOS or Android).</p>
+  <h2>3. Usage statistics and service providers</h2>
+  <p>To learn which parts of the game are too hard, whether it is fun and whether it works well, the app sends usage events to our analytics provider, such as "level 12 was cleared with a score of 900", "something was built on the island" or "a rewarded ad was watched". Each event carries a random ID generated when you install the app, the app name and version, and your operating system (iOS or Android).</p>
   <ul>
     <li>The random ID is not linked to your name, email, account or advertising identifier, and reinstalling the app creates a new one</li>
-    <li>Your IP address is discarded by our PostHog settings and is not stored, and no location is collected</li>
+    <li>Our analytics settings discard your IP address, so it is not stored with these events, and no location is collected</li>
     <li>No contacts, photos, microphone or camera data, and no screen recordings, are ever collected</li>
     <li>Events are never used for advertising or sold</li>
-    <li>If the app crashes, a crash report is sent to <a href="https://sentry.io/privacy/">Sentry</a>. It contains technical details only (device model, operating system and app version, and the error), with no name, account or screenshots. We ask Sentry not to store IP addresses, and reports are used only to fix bugs</li>
-    <li>Each time the app starts, Expo Insights receives a random install ID, the app version, and the phone's operating system and its version, so we can count installs and see which versions are in use. It carries no name, email or advertising identifier</li>
+    <li>If the app crashes, a crash report is sent to our crash-report provider. It contains technical details only (device model, operating system and app version, and the error), with no name, account or screenshots. We ask the provider not to store IP addresses, and reports are used only to fix bugs</li>
+    <li>Each time the app starts, an install-counting service receives a random install ID, the app version, and the phone's operating system and its version, so we can count installs and see which versions are in use. It carries no name, email or advertising identifier</li>
   </ul>
+  <p>We use a small number of service providers: usage statistics, crash reports, install counting and app updates. They may use the data described here only to provide their service to us, and we choose providers that commit to protecting it at least as well as this policy describes. You can email us at any time for the current list of providers and what each one receives.</p>
 
   <h2>4. App updates and technical connections</h2>
-  <p>The app checks for updates through Expo's update service, and the services above (Google, PostHog, Sentry, Apple and Expo) receive the routine technical information that any internet connection involves, such as an IP address, the app version and the device's operating system. We do not use that information to identify you, and where a service lets us turn off IP storage we have done so.</p>
+  <p>The app checks for updates through an app update service. That service, our other providers, Google and Apple receive the routine technical information that any internet connection involves, such as an IP address, the app version and the device's operating system. We do not use that information to identify you, and where a service lets us turn off IP storage we have done so.</p>
 
   <h2>5. Email</h2>
   <p>If you email us, we receive your email address and whatever you write. We use it only to reply and to improve the app. Please do not include sensitive information. We keep emails for as long as they are useful and delete them on request.</p>
@@ -101,13 +102,13 @@
   <p>The app is intended for a general audience and is not directed at children under 13 (or under the higher age that applies where you live). We do not knowingly collect personal data from children. Where the law requires a parent's or guardian's consent for a child to use online services, that consent is needed to use the app. If you believe a child has provided us with personal data, contact us and we will delete it.</p>
 
   <h2>8. Data retention and deletion</h2>
-  <p>Progress stays on your device until you delete the app. Advertising data is retained by Google under its retention policies. Anonymous usage events and crash reports are kept only as long as they are useful for fixing and improving the app. To ask for deletion of anonymous data held on your behalf, email us with the approximate date you installed the app and the store you used; because the data is anonymous, we may need these details to find it.</p>
+  <p>Progress stays on your device until you delete the app. Advertising data is retained by Google under its retention policies. Usage events and crash reports are kept only as long as they are useful for fixing and improving the app. To ask for deletion of usage data, email us with the approximate date you installed the app and the store you used; because the data does not identify you, we may need these details to find it.</p>
 
   <h2>9. Your rights and legal bases</h2>
-  <p>Depending on where you live (for example under the GDPR in Europe and the UK, or the CCPA in California), you may have the right to access, correct, delete or restrict the processing of your personal data, to object to or withdraw consent for personalized advertising, and to complain to your local data protection authority. Where the GDPR applies, we rely on your consent for personalized ads and on our legitimate interest in improving and fixing the app for anonymous statistics and crash reports. We do not sell or share personal information for cross-context behavioral advertising ourselves, and we do not respond to browser "Do Not Track" signals because the app is not a website. Use the choices in section 2, or contact us at the address below.</p>
+  <p>Depending on where you live (for example under the GDPR in Europe and the UK, or the CCPA in California), you may have the right to access, correct, delete or restrict the processing of your personal data, to object to or withdraw consent for personalized advertising, and to complain to your local data protection authority. Where the GDPR applies, we rely on your consent for personalized ads and on our legitimate interest in improving and fixing the app for usage statistics and crash reports. We do not sell or share personal information for cross-context behavioral advertising ourselves, and we do not respond to browser "Do Not Track" signals because the app is not a website. Use the choices in section 2, or contact us at the address below.</p>
 
   <h2>10. International transfers and security</h2>
-  <p>The services we use (Google, PostHog, Sentry, Apple) may process data in the United States and other countries, under their own safeguards. We take reasonable steps to protect the little data we handle, but no system can be guaranteed to be completely secure, and we are not responsible for how third-party services protect or use data they collect independently.</p>
+  <p>Google, Apple and our service providers may process data in the United States and other countries, under their own safeguards. We take reasonable steps to protect the little data we handle, but no system can be guaranteed to be completely secure, and, to the extent the law allows, we are not responsible for what independent companies such as Google and Apple do with data they collect for their own purposes.</p>
 
   <h2>11. Changes</h2>
   <p>If this policy changes, the new version will be posted here with a new "Last updated" date.</p>

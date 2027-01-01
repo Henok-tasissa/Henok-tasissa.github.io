@@ -43,12 +43,12 @@
 <header><div class="wrap"><div class="tile" style="width:44px;height:44px;font-size:26px" aria-hidden="true">O</div><a href="index.html">Orbit Blocks</a><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
 <main class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="updated">Orbit Blocks (Ring Slice on Android) · Last updated: 28 December 2026</p>
+  <p class="updated">Orbit Blocks (Ring Slice on Android) · Last updated: 1 January 2027</p>
 
   <p>This policy explains what <strong>Orbit Blocks</strong> (called <strong>Ring Slice</strong> on Android) ("the app"), published by Henok Tasissa ("we", an individual), does with your data on iOS and Android. We are the controller of the limited data described here. You can reach us at the email address in section 13.</p>
 
   <div class="card">
-    <strong>In short:</strong> the app has no accounts and no login. Your game progress stays on your device. The only data that leaves your device is anonymous usage statistics (no identity, no IP address stored), what Google AdMob needs to show ads, what Apple and RevenueCat need to process purchases on iOS, routine technical requests when the app checks for updates, and any email you choose to send us. We never sell your data.
+    <strong>In short:</strong> the app has no accounts and no login. Your game progress stays on your device. The only data that leaves your device is usage statistics and technical reports that are not linked to your identity (no IP address stored), what Google AdMob needs to show ads, what Apple and our purchase validation provider need to process purchases on iOS, routine technical requests when the app checks for updates, and any email you choose to send us. We never sell your data.
   </div>
 
   <h2>1. Data stored on your device</h2>
@@ -72,21 +72,23 @@
   </ul>
 
   <h2>3. In-app purchases</h2>
-  <p>Purchases (coin packs, the Starter Pack and Remove Ads) are offered only in the iOS version and are processed by the Apple App Store under its own terms and privacy policy. We never see your payment details. The Android version has no in-app purchases and does not use RevenueCat.</p>
-  <p>On iOS, we use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to validate purchases and let you restore them on a new device. RevenueCat receives a random anonymous app user ID generated on your device, the purchase receipt, and the technical information any internet service receives when an app connects to it. It does not receive your name or email.</p>
+  <p>Purchases (coin packs, the Starter Pack and Remove Ads) are offered only in the iOS version and are processed by the Apple App Store under its own terms and privacy policy. We never see your payment details. The Android version has no in-app purchases.</p>
+  <p>On iOS, we use a purchase validation provider to check purchases and let you restore them on a new device. It receives a random app user ID generated on your device, the purchase receipt, and the technical information any internet service receives when an app connects to it. It does not receive your name or email.</p>
 
-  <h2>4. Anonymous usage statistics</h2>
-  <p>To learn which levels are too hard, whether the game is fun and whether it works well, the app sends anonymous usage events to <a href="https://posthog.com/privacy">PostHog</a>, such as "level 12 completed with 3 stars", "a Legend game ended in zone 3" or "an ad was shown". Each event carries a random ID generated when you install the app, the app name and version, and your operating system (iOS or Android).</p>
+  <h2>4. Usage statistics and service providers</h2>
+  <p>To learn which levels are too hard, whether the game is fun and whether it works well, the app sends usage events to our analytics provider, such as "level 12 completed with 3 stars", "a Legend game ended in zone 3" or "an ad was shown". Each event carries a random ID generated when you install the app, the app name and version, and your operating system (iOS or Android).</p>
   <ul>
     <li>The random ID is not linked to your name, email, account or advertising identifier, and reinstalling the app creates a new one</li>
-    <li>Your IP address is discarded by our PostHog settings and is not stored, and no location is collected</li>
+    <li>Our analytics settings discard your IP address, so it is not stored with these events, and no location is collected</li>
     <li>No contacts, photos, microphone or camera data, and no screen recordings, are ever collected</li>
     <li>Events are never used for advertising or sold</li>
-    <li>If the app crashes, a crash report is sent to <a href="https://sentry.io/privacy/">Sentry</a>. It contains technical details only (device model, operating system and app version, and the error), with no name, account or screenshots. We ask Sentry not to store IP addresses, and reports are used only to fix bugs</li>
+    <li>If the app crashes, a crash report is sent to our crash-report provider. It contains technical details only (device model, operating system and app version, and the error), with no name, account or screenshots. We ask the provider not to store IP addresses, and reports are used only to fix bugs</li>
+    <li>Each time the app starts, an install-counting service receives a random install ID, the app version, and the phone's operating system and its version, so we can count installs and see which versions are in use. It carries no name, email or advertising identifier</li>
   </ul>
+  <p>We use a small number of service providers: usage statistics, crash reports, install counting, purchase validation and app updates. They may use the data described here only to provide their service to us, and we choose providers that commit to protecting it at least as well as this policy describes. You can email us at any time for the current list of providers and what each one receives.</p>
 
   <h2>5. App updates and technical connections</h2>
-  <p>The app checks for updates through Expo's update service, and the services above (Google, RevenueCat, PostHog, Sentry, Apple and Expo) receive the routine technical information that any internet connection involves, such as an IP address, the app version and the device's operating system. We do not use that information to identify you, and where a service lets us turn off IP storage we have done so.</p>
+  <p>The app checks for updates through an app update service. That service, our other providers, Google and Apple receive the routine technical information that any internet connection involves, such as an IP address, the app version and the device's operating system. We do not use that information to identify you, and where a service lets us turn off IP storage we have done so.</p>
 
   <h2>6. Feedback and email</h2>
   <p>The app has a "Send feedback" button that opens an email to us in your own mail app. Nothing is sent unless you press send. The email contains what you write plus the app version and your phone's operating system, and comes from your email address, which we use only to reply and to improve the app. Please do not include sensitive information. We keep feedback emails for as long as they are useful and delete them on request.</p>
@@ -97,20 +99,20 @@
     <li>No account, name, email, phone number or password (other than an email you choose to send us)</li>
     <li>No contacts, photos, microphone, camera or precise location</li>
     <li>We do not ourselves track you across other companies' apps or websites. Google AdMob may do so only if you allow tracking, as described in section 2</li>
-    <li>No server-sent notifications. If you turn on daily reminders, they are scheduled on your device and nothing about them is sent to us. The anonymous usage statistics (section 4) only note whether a reminder was opened, which kind it was and the time of day, and you can turn reminders off any time in Settings</li>
+    <li>No server-sent notifications. If you turn on daily reminders, they are scheduled on your device and nothing about them is sent to us. The usage statistics (section 4) only note whether a reminder was opened, which kind it was and the time of day, and you can turn reminders off any time in Settings</li>
   </ul>
 
   <h2>8. Children</h2>
   <p>The app is intended for a general audience and is not directed at children under 13 (or under the higher age that applies where you live). We do not knowingly collect personal data from children. Where the law requires a parent's or guardian's consent for a child to use online services, that consent is needed to use the app. If you believe a child has provided us with personal data, contact us and we will delete it.</p>
 
   <h2>9. Data retention and deletion</h2>
-  <p>Progress stays on your device until you delete the app. Advertising data is retained by Google under its retention policies. Purchase records are retained by Apple and RevenueCat as long as needed to honor your purchases and meet legal obligations. Anonymous usage events are kept only as long as they are useful for analysis. To ask for deletion of data held by RevenueCat or PostHog on your behalf, email us with the approximate date you installed the app or made a purchase and the store you used; because the data is anonymous, we may need these details to find it.</p>
+  <p>Progress stays on your device until you delete the app. Advertising data is retained by Google under its retention policies. Purchase records are retained by Apple and our purchase validation provider as long as needed to honor your purchases and meet legal obligations. Usage events and any crash reports are kept only as long as they are useful for improving the app. To ask for deletion of purchase or usage data held by our providers, email us with the approximate date you installed the app or made a purchase and the store you used; because the data does not identify you, we may need these details to find it.</p>
 
   <h2>10. Your rights and legal bases</h2>
-  <p>Depending on where you live (for example under the GDPR in Europe and the UK, or the CCPA in California), you may have the right to access, correct, delete or restrict the processing of your personal data, to object to or withdraw consent for personalized advertising, and to complain to your local data protection authority. Where the GDPR applies, we rely on your consent for personalized ads, on contract performance for purchases, and on our legitimate interest in improving the app for anonymous statistics. We do not sell or share personal information for cross-context behavioral advertising ourselves, and we do not respond to browser "Do Not Track" signals because the app is not a website. Use the choices in section 2, or contact us at the address below.</p>
+  <p>Depending on where you live (for example under the GDPR in Europe and the UK, or the CCPA in California), you may have the right to access, correct, delete or restrict the processing of your personal data, to object to or withdraw consent for personalized advertising, and to complain to your local data protection authority. Where the GDPR applies, we rely on your consent for personalized ads, on contract performance for purchases, and on our legitimate interest in improving and fixing the app for usage statistics and any crash reports. We do not sell or share personal information for cross-context behavioral advertising ourselves, and we do not respond to browser "Do Not Track" signals because the app is not a website. Use the choices in section 2, or contact us at the address below.</p>
 
   <h2>11. International transfers and security</h2>
-  <p>The services we use (Google, RevenueCat, PostHog, Sentry, Apple) may process data in the United States and other countries, under their own safeguards. We take reasonable steps to protect the little data we handle, but no system can be guaranteed to be completely secure, and we are not responsible for how third-party services protect or use data they collect independently.</p>
+  <p>Google, Apple and our service providers may process data in the United States and other countries, under their own safeguards. We take reasonable steps to protect the little data we handle, but no system can be guaranteed to be completely secure, and, to the extent the law allows, we are not responsible for what independent companies such as Google and Apple do with data they collect for their own purposes.</p>
 
   <h2>12. Changes</h2>
   <p>If this policy changes, the new version will be posted here with a new "Last updated" date.</p>
